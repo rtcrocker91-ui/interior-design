@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Interior Design Company</title>
+<meta name="description" content="A collection of kitchens, baths, and built-ins — full-service interior design work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="wordmark">Interior Design Company</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu"><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-hero wrap">
+    <p class="eyebrow">Portfolio</p>
+    <h1>Selected work.</h1>
+    <p class="lede">Kitchens, baths, built-ins, and full rooms — filter by category, or scroll through everything.</p>
+  </section>
+
+  <section class="wrap">
+    <div class="filter-bar" role="group" aria-label="Filter projects by category">
+      <button class="filter-btn" data-filter="all" aria-pressed="true">All Work</button>
+      <button class="filter-btn" data-filter="kitchen" aria-pressed="false">Kitchens</button>
+      <button class="filter-btn" data-filter="bath" aria-pressed="false">Baths</button>
+      <button class="filter-btn" data-filter="millwork" aria-pressed="false">Millwork &amp; Built-Ins</button>
+      <button class="filter-btn" data-filter="full-room" aria-pressed="false">Full Rooms</button>
+    </div>
+
+    <div class="project-grid" id="project-grid">
+
+      <div class="project-card" data-category="kitchen">
+        <div class="photo"><img src="images/kitchen-01-sage-marble-island.jpg" alt="Kitchen island with sage marble countertop, white oak cabinetry, and a brass pendant light"></div>
+        <h3>Sage &amp; Oak Kitchen</h3>
+        <p class="location"><!-- swap in real city/state -->Northeast, USA</p>
+        <p class="material-note">Sage marble · white oak · brass hardware</p>
+      </div>
+
+      <div class="project-card" data-category="millwork">
+        <div class="photo"><img src="images/millwork-02-bedroom-closet.jpg" alt="Built-in closet in sage green with a lacquered burnt-orange interior"></div>
+        <h3>Built-In With a Surprise</h3>
+        <p class="location"><!-- swap in real city/state -->Northeast, USA</p>
+        <p class="material-note">Painted millwork · lacquered interior · brass hardware</p>
+      </div>
+
+      <div class="project-card" data-category="bath">
+        <div class="photo"><img src="images/bath-01-sage-tile-stone-vanity.jpg" alt="Bathroom with sage green zellige tile and a blue-grey stone double vanity"></div>
+        <h3>Spa Bath in Sage</h3>
+        <p class="location"><!-- swap in real city/state -->Northeast, USA</p>
+        <p class="material-note">Zellige tile · stone vanity · brass fixtures</p>
+      </div>
+
+      <div class="project-card" data-category="millwork">
+        <div class="photo"><img src="images/millwork-01-mudroom-walnut.jpg" alt="Walnut mudroom built-in with coat hooks and shoe storage"></div>
+        <h3>Walnut Mudroom</h3>
+        <p class="location"><!-- swap in real city/state -->Northeast, USA</p>
+        <p class="material-note">Walnut millwork · brass hardware · woven storage</p>
+      </div>
+
+      <div class="project-card" data-category="kitchen">
+        <div class="photo"><img src="images/kitchen-02-coastal-blue-range.jpg" alt="Coastal kitchen with white shaker cabinets and an antique blue range"></div>
+        <h3>Coastal Cottage Kitchen</h3>
+        <p class="location"><!-- swap in real city/state -->Northeast, USA</p>
+        <p class="material-note">Painted shaker cabinetry · antique range · reclaimed pine</p>
+      </div>
+
+      <div class="project-card" data-category="bath">
+        <div class="photo"><img src="images/bath-02-wood-paneled-marble.jpg" alt="Wood-paneled bathroom with a marble-top vanity and brass fixtures"></div>
+        <h3>Wood-Paneled Bath</h3>
+        <p class="location"><!-- swap in real city/state -->Northeast, USA</p>
+        <p class="material-note">Reclaimed pine paneling · marble · nickel fixtures</p>
+      </div>
+
+      <div class="project-card" data-category="kitchen">
+        <div class="photo"><img src="images/kitchen-03-modern-wood-beam.jpg" alt="Modern kitchen with a wood beam ceiling and honed green concrete counters"></div>
+        <h3>Wood-Beamed Kitchen</h3>
+        <p class="location"><!-- swap in real city/state -->Northeast, USA</p>
+        <p class="material-note">Wood beam ceiling · honed concrete · white oak</p>
+      </div>
+
+      <div class="project-card" data-category="full-room">
+        <div class="photo"><img src="images/living-01-blue-sofa-nautical-art.jpg" alt="Living room with a blue upholstered sofa and framed nautical drawings"></div>
+        <h3>Living Room Refresh</h3>
+        <p class="location"><!-- swap in real city/state -->Northeast, USA</p>
+        <p class="material-note">Framed nautical drawings · linen upholstery · brass picture light</p>
+      </div>
+
+      <div class="project-card" data-category="bath">
+        <div class="photo"><img src="images/bath-03-blue-zellige-tub.jpg" alt="Bathroom with blue zellige tile surrounding the tub and a kilim rug"></div>
+        <h3>Blue Zellige Bath</h3>
+        <p class="location"><!-- swap in real city/state -->Northeast, USA</p>
+        <p class="material-note">Zellige tile · reclaimed wood floor · vintage vanity</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>See a room you'd want in your own home?</h2>
+      <p style="max-width:50ch;margin:0 auto 1.75rem;">Let's talk about your space.</p>
+      <a href="contact.html" class="btn btn-primary">Get in touch</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <span>&copy; <span id="year"></span> Interior Design Company</span>
+    <span>Northeast, USA — projects worldwide</span>
+    <a href="contact.html">Get in touch</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
